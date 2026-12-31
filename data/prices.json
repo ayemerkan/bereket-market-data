@@ -1,50 +1,42 @@
 {
-  "bulten_tarihi": "24.12.2026",
-  "last_update": "2026-12-31T13:48:13.053021Z",
+  "bulten_tarihi": "31.12.2026",
+  "last_update": "2026-12-31T23:03:54.185877Z",
   "source": "UKON",
   "ortalama": {
-    "dana": "606.94",
-    "kuzu": "618.29"
+    "dana": "609.90",
+    "kuzu": "619.71"
   },
   "regions": {
     "EGE": {
-      "dana": "607.00",
-      "kuzu": "673.00"
+      "dana": "609.00",
+      "kuzu": "675.00"
     },
     "AKDENİZ": {
-      "dana": "601.70",
+      "dana": "603.70",
       "kuzu": "603.00"
     },
     "MARMARA": {
-      "dana": "616.50",
-      "kuzu": "707.00"
+      "dana": "619.00",
+      "kuzu": "710.00"
     },
     "İÇ ANADOLU": {
-      "dana": "603.20",
-      "kuzu": "585.00"
+      "dana": "607.00",
+      "kuzu": "590.00"
     },
     "DOĞU ANADOLU": {
-      "dana": "605.00",
+      "dana": "607.40",
       "kuzu": "560.00"
     },
     "GÜNEYDOĞU ANADOLU": {
-      "dana": "598.70",
+      "dana": "601.70",
       "kuzu": "560.00"
     },
     "KARADENİZ": {
-      "dana": "616.50",
+      "dana": "621.50",
       "kuzu": "640.00"
     }
   },
   "history": [
-    {
-      "date": "2026-09-02T20:25:29.530011Z",
-      "bulten_tarihi": "27.08.2026",
-      "ortalama": {
-        "dana": "590.30",
-        "kuzu": "629.43"
-      }
-    },
     {
       "date": "2026-09-03T02:38:44.859387Z",
       "bulten_tarihi": "27.08.2026",
@@ -2915,6 +2907,14 @@
       "ortalama": {
         "dana": "606.94",
         "kuzu": "618.29"
+      }
+    },
+    {
+      "date": "2026-12-31T23:03:54.185877Z",
+      "bulten_tarihi": "31.12.2026",
+      "ortalama": {
+        "dana": "609.90",
+        "kuzu": "619.71"
       }
     }
   ]
